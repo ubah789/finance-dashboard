@@ -1,10 +1,10 @@
-# 💰 Aurum — Personal Finance Tracker & Portfolio Dashboard
+#  Aurum — Personal Finance Tracker & Portfolio Dashboard
 
 A high-end, professional finance dashboard built with **React (Vite)**, **Tailwind CSS**, **Framer Motion**, and **Recharts**.
 
 ---
 
-## 🚀 Quick Setup (VS Code)
+## Quick Setup (VS Code)
 
 ### 1. Prerequisites
 Make sure you have Node.js (v18+) installed:
@@ -32,7 +32,7 @@ Open **http://localhost:5173** in your browser. 🎉
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 aurum-finance/
@@ -68,7 +68,7 @@ aurum-finance/
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Details |
 |---|---|
@@ -88,7 +88,7 @@ aurum-finance/
 
 ---
 
-## 🎨 Design System
+##  Design System
 
 | Token | Value |
 |---|---|
@@ -102,7 +102,7 @@ aurum-finance/
 
 ---
 
-## 🛠 Build for Production
+##  Build for Production
 
 ```bash
 npm run build
@@ -111,7 +111,7 @@ npm run preview
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```
 react + react-dom       UI framework
