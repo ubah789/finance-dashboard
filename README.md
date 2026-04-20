@@ -1,5 +1,5 @@
 #  Aurum — Personal Finance Tracker & Portfolio Dashboard
-
+https://finance-dashboard-seven-ochre-56.vercel.app/
 A high-end, professional finance dashboard built with **React (Vite)**, **Tailwind CSS**, **Framer Motion**, and **Recharts**.
 
 ---
